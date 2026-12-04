@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-04T00:12:34+09:00",
+  "updated_at": "2026-12-04T17:45:29+09:00",
   "source": "TDnet",
   "items": [
+    {
+      "id": "5d702ebab59f41a5c7",
+      "code": "6315",
+      "name": "TOWA",
+      "date": "2026-12-04",
+      "time": "15:30",
+      "title": "主要株主及び主要株主である筆頭株主の異動に関するお知らせ",
+      "url": "https://www.release.tdnet.info/inbs/140120261204591942.pdf",
+      "important": false,
+      "source": "TDnet"
+    },
     {
       "id": "15d7f42b6df22c03ec",
       "code": "6768",
